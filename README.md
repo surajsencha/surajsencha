@@ -38,12 +38,12 @@ These days I'm mostly working with **C++, Go, TypeScript, Node.js, PostgreSQL, R
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Live Snippet Broadcasting</h3>
-      A real-time snippet broadcasting project where an owner publishes updates and connected viewers receive them through Server-Sent Events.
+      <h3>Peer-to-Peer File Transfer</h3>
+      A browser-based file transfer app that sends files directly between two peers over a WebRTC data channel. A lightweight WebSocket server handles signaling, while the interface shows connection status and transfer progress.
       <br /><br />
-      <strong>Node.js · Express · SSE · JavaScript</strong>
+      <strong>React · TypeScript · WebRTC · WebSocket · Node.js</strong>
       <br /><br />
-      <a href="https://github.com/surajsencha/SSE_project">View repository</a>
+      <a href="https://github.com/surajsencha/File-Transfer">View repository</a>
     </td>
     <td width="50%" valign="top">
       <h3>API Vault</h3>
