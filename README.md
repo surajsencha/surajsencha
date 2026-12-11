@@ -8,7 +8,7 @@
 
 I'm a Computer Science undergraduate at **IIIT Vadodara**. I enjoy building things that work under the hood — backend systems, real-time communication, networking, databases, and distributed applications.
 
-These days I'm mostly working with **C++, Go, TypeScript, Node.js, PostgreSQL, Redis, and Docker** — building projects, exploring system internals, and understanding how software works beyond just making it run.
+ I mostly work with **C++, Go, TypeScript, Node.js, PostgreSQL, Redis, and Docker** — building projects, exploring system internals, and understanding how software works beyond just making it run.
 
 - Building backend systems and REST APIs.
 - Exploring distributed systems, networking, and system design.
