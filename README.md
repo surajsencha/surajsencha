@@ -9,6 +9,37 @@
 [![Profile views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=2ea44f)](https://github.com/YOUR_GITHUB_USERNAME)
 
 </div>
+<p align="center">
+  <img src="./assets/suraj-cyberpunk.svg"
+       alt="Suraj Sencha — cyberpunk profile"
+       width="100%" />
+</p>
+
+### // whoami
+
+I'm Suraj, a Computer Science undergraduate at **IIIT Vadodara**.
+
+i build backend systems, real-time applications, and developer tools.
+interested in how things work under the hood — from TCP connections
+and distributed systems to databases and cloud infrastructure.
+
+### // currently
+
+- building backend systems and exploring distributed architectures
+- working with Go, C++, TypeScript, Node.js and PostgreSQL
+- exploring system design, networking and database internals
+- turning interesting ideas into working software
+
+### // projects
+
+- Redis-compatible in-memory database in Go
+- GStreamer-based C++ media streaming client
+- MERN-based Event Registration System
+- Real-time snippet broadcasting using SSE
+
+### // contact
+
+`IIIT Vadodara` · `YOUR_LINKEDIN` · `YOUR_EMAIL`
 
 ---
 
