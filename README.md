@@ -183,7 +183,7 @@ A MERN-based event registration platform with authentication, role-based access 
 
 <p align="center">
   <img
-    src="https://ghchart.rshah.org/16A34A/YOUR_USERNAME"
+    src="https://ghchart.rshah.org/16A34A/surajsencha"
     alt="GitHub Contribution Graph"
     width="100%"
   />
