@@ -46,12 +46,12 @@ These days I'm mostly working with **C++, Go, TypeScript, Node.js, PostgreSQL, R
       <a href="https://github.com/surajsencha/SSE_project">View repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>Deployment Platform</h3>
-      An evolving cloud deployment platform exploring application deployment with Docker, with a roadmap toward orchestration, monitoring, autoscaling, and distributed services.
+      <h3>API Vault</h3>
+      A TypeScript monorepo with separate frontend, backend, and worker applications. The backend uses Hono, with shared workspace packages for database access, types, and Zod schemas.
       <br /><br />
-      <strong>Node.js · TypeScript · Docker · PostgreSQL</strong>
+      <strong>TypeScript · React · Hono · Zod · Monorepo</strong>
       <br /><br />
-      <a href="https://github.com/surajsencha/deployment-platform">View repository</a>
+      <a href="https://github.com/surajsencha/API-VAULT">View repository</a>
     </td>
   </tr>
 </table>
