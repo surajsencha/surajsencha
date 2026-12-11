@@ -43,7 +43,7 @@ These days I'm mostly working with **C++, Go, TypeScript, Node.js, PostgreSQL, R
       <br /><br />
       <strong>React · TypeScript · WebRTC · WebSocket · Node.js</strong>
       <br /><br />
-      <a href="https://github.com/surajsencha/File-Transfer">View repository</a>
+      <a href="https://github.com/surajsencha/File-Transfer">View repository</a> · <a href="https://file-transfer-mocha.vercel.app/">Live demo</a>
     </td>
     <td width="50%" valign="top">
       <h3>API Vault</h3>
