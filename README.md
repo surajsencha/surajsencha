@@ -56,11 +56,11 @@ These days I'm mostly working with **C++, Go, TypeScript, Node.js, PostgreSQL, R
   </tr>
 </table>
 
-## Currently chasing
+## Currently exploring
 
-Understanding how systems actually work — from TCP connections and database internals to distributed architectures, scalable backends, and cloud infrastructure.
+I'm currently exploring **Artificial Intelligence and Retrieval-Augmented Generation (RAG)** — learning how to connect LLMs with relevant context and external knowledge sources to build more useful AI applications.
 
-The goal is to build reliable software that feels simple on the outside, regardless of how complicated things are underneath.
+I'm interested in understanding how these systems retrieve, process, and use information to generate accurate, context-aware responses.
 
 ## The toolbox
 
