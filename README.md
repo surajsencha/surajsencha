@@ -15,6 +15,12 @@ I'm a Computer Science undergraduate at **IIIT Vadodara**. I enjoy building thin
 - Working with real-time technologies like WebSockets, WebRTC, and TCP.
 - Exploring AI engineering, LLMs, RAG pipelines, embeddings, and vector databases.
 - Learning by building things from scratch.
+  
+## Currently exploring
+
+I'm currently exploring **Artificial Intelligence and Retrieval-Augmented Generation (RAG)**, learning how to connect LLMs with relevant context and external knowledge sources to build more useful AI applications.
+
+I'm interested in understanding how these systems retrieve, process, and use information to generate accurate, context-aware responses.
 
 ## Things I've built
 
@@ -75,11 +81,7 @@ I'm a Computer Science undergraduate at **IIIT Vadodara**. I enjoy building thin
   </tr>
 </table>
 
-## Currently exploring
 
-I'm currently exploring **Artificial Intelligence and Retrieval-Augmented Generation (RAG)** — learning how to connect LLMs with relevant context and external knowledge sources to build more useful AI applications.
-
-I'm interested in understanding how these systems retrieve, process, and use information to generate accurate, context-aware responses.
 
 ## The toolbox
 
