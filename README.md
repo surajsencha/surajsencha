@@ -54,6 +54,24 @@ I'm a Computer Science undergraduate at **IIIT Vadodara**. I enjoy building thin
       <a href="https://github.com/surajsencha/API-VAULT">View repository</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Speculative RAG Assistant</h3>
+      An experimental PDF research assistant exploring Speculative RAG. The current prototype extracts PDFs, creates overlapping chunks, generates sentence-transformer embeddings, and retrieves relevant passages using FAISS. The project also documents a direction for parallel draft generation and verifier-based selection.
+      <br /><br />
+      <strong>Python · PyMuPDF · Sentence Transformers · FAISS</strong>
+      <br /><br />
+      <a href="https://github.com/surajsencha/Speculative-RAG-">View repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Person Chat AI</h3>
+      A WhatsApp persona-chat prototype that parses chat exports, reconstructs conversational turns, builds communication-style profiles, and retrieves similar historical exchanges to generate context-aware replies.
+      <br /><br />
+      <strong>Node.js · LangChain · Ollama · PostgreSQL · pgvector</strong>
+      <br /><br />
+      <a href="https://github.com/surajsencha/person-chat-ai">View repository</a>
+    </td>
+  </tr>
 </table>
 
 ## Currently exploring
