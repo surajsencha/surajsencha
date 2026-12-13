@@ -57,15 +57,15 @@ I'm a Computer Science undergraduate at **IIIT Vadodara**. I enjoy building thin
   <tr>
     <td width="50%" valign="top">
       <h3>Speculative RAG Assistant</h3>
-      An experimental PDF research assistant exploring Speculative RAG. The current prototype extracts PDFs, creates overlapping chunks, generates sentence-transformer embeddings, and retrieves relevant passages using FAISS. The project also documents a direction for parallel draft generation and verifier-based selection.
+      A semester AI course project exploring Speculative RAG through a PDF research assistant. The prototype extracts PDFs, creates overlapping chunks, generates sentence-transformer embeddings, and retrieves relevant passages using FAISS, with a focus on parallel drafting and verifier-based selection.
       <br /><br />
       <strong>Python · PyMuPDF · Sentence Transformers · FAISS</strong>
       <br /><br />
       <a href="https://github.com/surajsencha/Speculative-RAG-">View repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>Person Chat AI</h3>
-      A WhatsApp persona-chat prototype that parses chat exports, reconstructs conversational turns, builds communication-style profiles, and retrieves similar historical exchanges to generate context-aware replies.
+      <h3>Person Chat AI <em>(In Progress)</em></h3>
+      An ongoing WhatsApp persona-chat project that parses chat exports, reconstructs conversational turns, builds communication-style profiles, and retrieves similar historical exchanges to generate context-aware replies.
       <br /><br />
       <strong>Node.js · LangChain · Ollama · PostgreSQL · pgvector</strong>
       <br /><br />
