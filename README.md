@@ -28,12 +28,12 @@ I'm a Computer Science undergraduate at **IIIT Vadodara**. I enjoy building thin
       <a href="https://github.com/surajsencha/Redis-Clone">View repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>Linux Media Client</h3>
-      A modular C++17 media streaming application built with GStreamer on Linux, with sender/receiver modes, configurable network parameters, and asynchronous pipeline management.
+      <h3>Speculative RAG Assistant</h3>
+      A semester AI course project exploring Speculative RAG through a PDF research assistant. The prototype extracts PDFs, creates overlapping chunks, generates sentence-transformer embeddings, and retrieves relevant passages using FAISS, with a focus on parallel drafting and verifier-based selection.
       <br /><br />
-      <strong>C++ · GStreamer · Linux · Networking</strong>
+      <strong>Python · PyMuPDF · Sentence Transformers · FAISS</strong>
       <br /><br />
-      <a href="https://github.com/surajsencha/Linux-media-client">View repository</a>
+      <a href="https://github.com/surajsencha/Speculative-RAG-">View repository</a>
     </td>
   </tr>
   <tr>
@@ -56,12 +56,12 @@ I'm a Computer Science undergraduate at **IIIT Vadodara**. I enjoy building thin
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Speculative RAG Assistant</h3>
-      A semester AI course project exploring Speculative RAG through a PDF research assistant. The prototype extracts PDFs, creates overlapping chunks, generates sentence-transformer embeddings, and retrieves relevant passages using FAISS, with a focus on parallel drafting and verifier-based selection.
+      <h3>Linux Media Client</h3>
+      A modular C++17 media streaming application built with GStreamer on Linux, with sender/receiver modes, configurable network parameters, and asynchronous pipeline management.
       <br /><br />
-      <strong>Python · PyMuPDF · Sentence Transformers · FAISS</strong>
+      <strong>C++ · GStreamer · Linux · Networking</strong>
       <br /><br />
-      <a href="https://github.com/surajsencha/Speculative-RAG-">View repository</a>
+      <a href="https://github.com/surajsencha/Linux-media-client">View repository</a>
     </td>
     <td width="50%" valign="top">
       <h3>Person Chat AI <em>(In Progress)</em></h3>
