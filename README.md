@@ -2,6 +2,16 @@
   <img src="./assets/cyberpunk-neon.svg" alt="Suraj — cyberpunk profile" width="100%" />
 </p>
 
+<p align="center">
+  <strong>Backend systems · Real-time communication · AI & RAG</strong>
+  <br /><br />
+  <a href="mailto:senchasuraj96@gmail.com">
+    <img src="https://img.shields.io/badge/Email-senchasuraj96%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email Suraj" />
+  </a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=surajsencha&style=flat&color=brightgreen" alt="Profile views" />
+</p>
+
 ---
 
 ## Hey, I'm Suraj 👋
