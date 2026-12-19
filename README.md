@@ -80,14 +80,6 @@ I'm interested in understanding how these systems retrieve, process, and use inf
       <br /><br />
       <a href="https://github.com/surajsencha/Linux-media-client">View repository</a>
     </td>
-    <td width="50%" valign="top">
-      <h3>Person Chat AI <em>(In Progress)</em></h3>
-      An ongoing WhatsApp persona-chat project that parses chat exports, reconstructs conversational turns, builds communication-style profiles, and retrieves similar historical exchanges to generate context-aware replies.
-      <br /><br />
-      <strong>Node.js · LangChain · Ollama · PostgreSQL · pgvector</strong>
-      <br /><br />
-      <a href="https://github.com/surajsencha/person-chat-ai">View repository</a>
-    </td>
   </tr>
 </table>
 
